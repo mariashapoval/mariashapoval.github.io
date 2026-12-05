@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Три IDEF0-диаграммы выведения птенцов императорских пингвинов. Контекст, декомпозиция процесса и детализация выращивания птенца.">
+  <link rel="canonical" href="https://mariashapoval.github.io/diagrams/penguins-idef0/">
+  <title>Выведение пингвинов в нотации IDEF0 | Мария Шаповал</title>
+  <link rel="stylesheet" href="/assets/styles.css">
+  <link rel="stylesheet" href="/assets/diagram-viewer.css">
+  <script src="/assets/theme.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">К содержанию</a>
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="brand" href="/">Мария Шаповал</a>
+      <nav aria-label="Основная навигация">
+        <a href="/#works">Кейсы</a>
+        <a href="/#diagrams" aria-current="location">Диаграммы</a>
+        <a href="/templates/technical-spec/">Шаблон ТЗ</a>
+      </nav>
+      <button class="theme-toggle" type="button" data-theme-toggle hidden>Тёмная тема</button>
+    </div>
+  </header>
+
+  <main id="main" class="wrap diagram-page">
+    <a class="diagram-back" href="/#diagrams">← Все диаграммы</a>
+    <div class="diagram-heading">
+      <h1>Выведение пингвинов в нотации IDEF0</h1>
+    </div>
+    <nav class="diagram-sequence-nav" aria-label="Уровни модели IDEF0">
+      <a href="#context">1. Контекстная диаграмма</a>
+      <a href="#decomposition">2. Декомпозиция процесса</a>
+      <a href="#chick-rearing">3. Выращивание птенца</a>
+    </nav>
+
+    <div class="diagram-sequence">
+      <section id="context" aria-labelledby="context-title">
+        <h2 id="context-title">1. Контекстная диаграмма</h2>
+        <p>Общая функция модели и её вход, выход, управляющие условия и механизмы.</p>
+        <a href="/assets/diagrams/penguins-context.jpg" aria-label="Открыть контекстную диаграмму в полном размере">
+          <img src="/assets/diagrams/penguins-context.jpg" alt="Контекстная IDEF0-диаграмма выведения птенцов императорских пингвинов" width="1218" height="804">
+        </a>
+      </section>
+      <section id="decomposition" aria-labelledby="decomposition-title">
+        <h2 id="decomposition-title">2. Декомпозиция процесса</h2>
+        <p>Общая функция раскрыта через создание пары, высиживание яйца, выращивание птенца и достижение самостоятельности.</p>
+        <a href="/assets/diagrams/penguins-decomposition.jpg" aria-label="Открыть декомпозицию процесса в полном размере">
+          <img src="/assets/diagrams/penguins-decomposition.jpg" alt="Четыре функции выведения птенца и связи между ними" width="1289" height="875" loading="lazy">
+        </a>
+      </section>
+      <section id="chick-rearing" aria-labelledby="chick-rearing-title">
+        <h2 id="chick-rearing-title">3. Выращивание птенца</h2>
+        <p>Детализация одной функции модели. На схеме показаны согревание, кормление, группирование птенцов и исследование территории.</p>
+        <a href="/assets/diagrams/penguins-chick-rearing.jpg" aria-label="Открыть диаграмму выращивания птенца в полном размере">
+          <img src="/assets/diagrams/penguins-chick-rearing.jpg" alt="Декомпозиция выращивания птенца на четыре функции" width="1289" height="875" loading="lazy">
+        </a>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-row">
+      <span>Мария Шаповал · Портфолио системного аналитика</span>
+      <a href="https://github.com/mariashapoval">GitHub</a>
+    </div>
+  </footer>
+</body>
+</html>

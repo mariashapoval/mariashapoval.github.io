@@ -43,6 +43,23 @@
 .diagram-frame:focus-visible { outline-offset: -3px; }
 .diagram-frame img { width: 100%; max-width: none; height: auto; }
 
+.diagram-sequence-nav { display: flex; flex-wrap: wrap; gap: .45rem 1.25rem; margin-block: 1.25rem; }
+.diagram-sequence { display: grid; gap: 1.75rem; }
+.diagram-sequence section { min-width: 0; scroll-margin-top: 1.25rem; }
+.diagram-sequence h2 { margin-bottom: .45rem; font-size: clamp(1.45rem, 3vw, 2.15rem); }
+.diagram-sequence p { margin-bottom: .65rem; color: var(--muted); }
+.diagram-sequence a {
+  display: block;
+  width: fit-content;
+  max-width: 100%;
+  border: 1px solid var(--edge);
+  border-radius: .5rem;
+  overflow: hidden;
+  background: #fff;
+  cursor: zoom-in;
+}
+.diagram-sequence img { height: auto; }
+
 .diagram-agents { margin-top: clamp(1.75rem, 4vw, 3rem); }
 .diagram-agents dl {
   display: grid;

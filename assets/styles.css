@@ -201,6 +201,7 @@ a:hover { text-decoration-thickness: .14em; }
 .case-card a, .diagram-card a:last-child { margin-top: auto; font-weight: 650; }
 .thumbnail {
   display: grid;
+  grid-template-rows: minmax(0, 1fr);
   place-items: center;
   align-self: stretch;
   aspect-ratio: 16 / 9;

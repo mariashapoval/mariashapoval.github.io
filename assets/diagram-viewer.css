@@ -7,7 +7,7 @@
   line-height: 1.06;
   text-wrap: balance;
 }
-.diagram-heading > p:not(.eyebrow) { max-width: 62ch; color: var(--muted); }
+.diagram-heading > p:not(.eyebrow) { color: var(--muted); }
 .diagram-heading > p + p { margin-top: .55rem; }
 .diagram-board {
   overflow: hidden;

@@ -55,12 +55,10 @@
 .concept-text h2:first-child { margin-top: 0; }
 .concept-text h3 { margin: 1.25rem 0 .6rem; }
 .concept-text h4 { margin: 1.1rem 0 .45rem; font-size: 1.08rem; line-height: 1.4; }
-.concept-text > p, .concept-text > ul, .concept-text > ol { max-width: 74ch; }
 .concept-text p + p { margin-top: .6rem; }
 .concept-text ul, .concept-text ol { margin-block: .55rem; padding-inline-start: 1.5rem; }
 .concept-text li + li { margin-top: .25rem; }
 .concept-text .button { margin-top: 1.6rem; }
-.concept-text--justified > :is(p, ul, ol) { max-width: none; }
 .concept-text--justified :is(p, li) { text-align: justify; hyphens: auto; }
 
 .concept-table {
@@ -96,7 +94,7 @@
 .concept-figure img { height: auto; }
 .concept-figure figcaption { margin-top: .4rem; color: var(--muted); font-size: .9rem; }
 
-.template-hero > p:last-of-type { max-width: 58ch; color: var(--hero-muted); }
+.template-hero > p:last-of-type { color: var(--hero-muted); }
 .template-hero .button { margin-top: 1rem; background: var(--highlight); color: var(--highlight-ink); }
 .template-text .concept-table :is(th, td) { overflow-wrap: break-word; }
 .template-text .concept-table[data-requirement-ids] :is(th, td):first-child { white-space: nowrap; }

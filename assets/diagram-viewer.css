@@ -1,0 +1,44 @@
+.diagram-page { padding-block: clamp(1.5rem, 5vw, 3rem); }
+.diagram-back { font-size: .94rem; }
+.diagram-heading { margin-block: 1.15rem 1.35rem; }
+.diagram-heading h1 {
+  margin-block: .35rem .65rem;
+  font-size: clamp(2.15rem, 5.2vw, 3.8rem);
+  line-height: 1.06;
+  text-wrap: balance;
+}
+.diagram-heading > p:last-child { max-width: 62ch; color: var(--muted); }
+.diagram-board {
+  overflow: hidden;
+  border: 1px solid var(--edge);
+  border-radius: .75rem;
+  background: var(--surface);
+}
+.diagram-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .55rem 1rem;
+  align-items: center;
+  justify-content: space-between;
+  padding: .65rem .8rem;
+  border-bottom: 1px solid var(--edge);
+}
+.diagram-zoom:not([hidden]) { display: flex; flex-wrap: wrap; align-items: center; gap: .35rem; }
+.diagram-zoom button {
+  min-width: 2rem;
+  min-height: 2.3rem;
+  padding: .35rem .6rem;
+  border: 1px solid var(--edge);
+  border-radius: .35rem;
+  background: var(--surface);
+  color: var(--ink);
+  font: 600 .88rem/1.2 var(--sans);
+  cursor: pointer;
+}
+.diagram-zoom button[aria-pressed="true"] { background: var(--tint); }
+.diagram-zoom button:disabled { opacity: .6; cursor: default; }
+.diagram-zoom output { min-width: 4ch; text-align: center; color: var(--muted); font-size: .875rem; }
+.diagram-open { color: var(--blue); font-size: .9rem; font-weight: 650; }
+.diagram-frame { max-height: min(68vh, 42rem); overflow: auto; background: #f3f4f6; }
+.diagram-frame:focus-visible { outline-offset: -3px; }
+.diagram-frame img { width: 100%; max-width: none; height: auto; }

@@ -213,6 +213,9 @@ a:hover { text-decoration-thickness: .14em; }
   border-radius: .5rem;
 }
 .thumbnail img { width: 100%; height: 100%; object-fit: contain; }
+.diagram-feature { margin-bottom: .95rem; }
+.thumbnail--detail { align-self: center; margin-bottom: 0; padding: 0; }
+.thumbnail--detail img { object-fit: cover; object-position: 13% 48%; }
 
 .template-feature { background: var(--tint); }
 .example {

@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Диаграмма процесса подбора кандидатов с помощью чат-бота: скрининг, запись на собеседование и обратная связь.">
+  <link rel="canonical" href="https://mariashapoval.github.io/diagrams/hr-tech/">
+  <title>Подбор кандидатов через чат-бот | Мария Шаповал</title>
+  <link rel="stylesheet" href="/assets/styles.css">
+  <link rel="stylesheet" href="/assets/diagram-viewer.css">
+  <script src="/assets/theme.js"></script>
+  <script src="/assets/diagram-viewer.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">К содержанию</a>
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="brand" href="/">Мария Шаповал</a>
+      <nav aria-label="Основная навигация">
+        <a href="/#works">Кейсы</a>
+        <a href="/#diagrams" aria-current="location">Диаграммы</a>
+        <a href="/templates/technical-spec/">Шаблон ТЗ</a>
+      </nav>
+      <button class="theme-toggle" type="button" data-theme-toggle hidden>Тёмная тема</button>
+    </div>
+  </header>
+
+  <main id="main" class="wrap diagram-page">
+    <a class="diagram-back" href="/#diagrams">← Все диаграммы</a>
+    <div class="diagram-heading">
+      <p class="eyebrow">HR Tech</p>
+      <h1>Подбор кандидатов через чат-бот</h1>
+      <p>Бот знакомит кандидата с вакансией, задаёт вопросы для скрининга, предлагает время собеседования и собирает обратную связь. На схеме также показаны отказ, отсутствие ответа и техническая ошибка.</p>
+    </div>
+
+    <figure class="diagram-board" aria-label="Схема подбора кандидатов" data-diagram-viewer>
+      <div class="diagram-toolbar">
+        <div class="diagram-zoom" role="group" aria-label="Масштаб диаграммы" data-diagram-controls hidden>
+          <button type="button" data-zoom="fit" aria-pressed="true">Вписать</button>
+          <button type="button" data-zoom="actual" aria-pressed="false">100%</button>
+          <button type="button" data-zoom="out" aria-label="Уменьшить масштаб">−</button>
+          <output aria-label="Текущий масштаб"></output>
+          <button type="button" data-zoom="in" aria-label="Увеличить масштаб">+</button>
+        </div>
+        <a class="diagram-open" href="/assets/diagrams/hr-tech.svg">Открыть SVG</a>
+      </div>
+      <div class="diagram-frame" tabindex="0" role="region" aria-label="Диаграмма с прокруткой" data-diagram-frame>
+        <img src="/assets/diagrams/hr-tech.svg" alt="Шаги бота и кандидата от первого контакта через скрининг до собеседования и оценки диалога, с альтернативными сценариями" width="10911" height="2191">
+      </div>
+    </figure>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-row">
+      <span>Мария Шаповал · Портфолио системного аналитика</span>
+      <a href="https://github.com/mariashapoval">GitHub</a>
+    </div>
+  </footer>
+</body>
+</html>

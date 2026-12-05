@@ -16,8 +16,6 @@
   text-wrap: balance;
   overflow-wrap: anywhere;
 }
-.concept-hero .lead { max-width: 51ch; color: var(--hero-muted); }
-.concept-hero .button { margin-top: 1rem; background: var(--highlight); color: var(--highlight-ink); }
 .concept-hero :focus-visible { outline-color: var(--highlight); }
 
 .concept-layout {

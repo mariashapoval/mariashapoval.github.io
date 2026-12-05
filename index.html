@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Портфолио Марии Шаповал. Кейсы системного анализа, диаграммы BPMN, C4 и ER и пример технического задания.">
+  <link rel="canonical" href="https://mariashapoval.github.io/">
+  <title>Мария Шаповал | Портфолио системного аналитика</title>
+  <link rel="stylesheet" href="/assets/styles.css">
+  <script src="/assets/theme.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">К содержанию</a>
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="brand" href="/">Мария Шаповал</a>
+      <nav aria-label="Основная навигация">
+        <a href="/#works">Кейсы</a>
+        <a href="/#diagrams">Диаграммы</a>
+        <a href="/templates/technical-spec/">Шаблон ТЗ</a>
+      </nav>
+      <button class="theme-toggle" type="button" data-theme-toggle hidden>Тёмная тема</button>
+    </div>
+  </header>
+
+  <main id="main" class="wrap">
+
+    <div class="hero">
+      <div>
+        <p class="eyebrow">Портфолио системного аналитика</p>
+        <h1>Мария Шаповал</h1>
+        <p>Описываю бизнес-процессы и проектирую системы. Здесь собраны примеры требований, диаграмм и решений, которые я оформляю для разработки и приёмки.</p>
+        <a class="button" href="#works">Смотреть кейсы</a>
+      </div>
+      <aside class="hero-spec" aria-labelledby="sample-title">
+        <h2 id="sample-title">Пример проверяемого требования</h2>
+        <dl>
+          <div>
+            <dt>Цель</dt>
+            <dd>Сотрудник бронирует переговорную без координатора.</dd>
+          </div>
+          <div>
+            <dt>Правило</dt>
+            <dd>Система создаёт бронь, если выбранный слот свободен.</dd>
+          </div>
+          <div>
+            <dt>Приёмка</dt>
+            <dd>Из двух одновременных запросов на один слот подтверждается один.</dd>
+          </div>
+        </dl>
+      </aside>
+    </div>
+
+    <section class="site-section" id="works" aria-labelledby="works-title">
+      <div class="section-head">
+        <h2 id="works-title">Кейсы</h2>
+      </div>
+
+      <article class="feature">
+        <div>
+          <p class="eyebrow">Учебный проект по системному анализу</p>
+          <h3>Робот и точка</h3>
+          <p>Спроектировала оформление и оплату заказов через терминал. В проекте собраны требования, макеты, сценарии, архитектура C4, модель данных и контракт OpenAPI.</p>
+          <a class="button" href="https://mariashapoval.github.io/robot-and-dot/">Смотреть полный кейс</a>
+        </div>
+        <a class="feature-art" href="/assets/diagrams/terminal-order.svg" aria-label="Открыть BPMN оформления заказа в полном размере">
+          <img src="/assets/diagrams/terminal-order.svg" alt="BPMN оформления заказа и оплаты через терминал" width="1294" height="650">
+        </a>
+      </article>
+
+      <div class="case-grid">
+        <article class="case-card">
+          <p class="eyebrow">Демонстрационный кейс</p>
+          <h3>ИИ-ассистент для разбора обращений</h3>
+          <p>Границы MVP, проверка подсказок оператором и критерии приёмки на вымышленных заявках.</p>
+          <a href="/cases/assistant/">Смотреть концепт ассистента</a>
+        </article>
+        <article class="case-card">
+          <p class="eyebrow">Демонстрационный кейс</p>
+          <h3>Поиск по медиархиву</h3>
+          <p>Сценарий от расшифровки учебной видеозаписи до поиска фрагмента по тексту и тайм-коду.</p>
+          <a href="/cases/media-archive/">Смотреть концепт медиархива</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="site-section" id="diagrams" aria-labelledby="diagrams-title">
+      <div class="section-head">
+        <h2 id="diagrams-title">Диаграммы</h2>
+        <p>Три вида моделей из проекта «Робот и точка». Схемы открываются в полном размере.</p>
+      </div>
+      <div class="diagram-grid">
+        <article class="diagram-card">
+          <a class="thumbnail" href="/assets/diagrams/terminal-order.svg" aria-label="Открыть BPMN оформления заказа">
+            <img src="/assets/diagrams/terminal-order.svg" alt="Процесс оформления и оплаты заказа в BPMN" loading="lazy">
+          </a>
+          <p class="eyebrow">BPMN</p>
+          <h3>Оформление заказа</h3>
+          <p>Гостевой сценарий, вход по SMS и варианты исхода платежа.</p>
+          <a href="https://mariashapoval.github.io/robot-and-dot/brs/">Контекст процесса</a>
+        </article>
+        <article class="diagram-card">
+          <a class="thumbnail" href="/assets/diagrams/system-context.svg" aria-label="Открыть контекстную диаграмму C4">
+            <img src="/assets/diagrams/system-context.svg" alt="Контекст системы и её внешних участников в C4" loading="lazy">
+          </a>
+          <p class="eyebrow">C4</p>
+          <h3>Контекст системы</h3>
+          <p>Границы системы, роли участников и внешние интеграции.</p>
+          <a href="https://mariashapoval.github.io/robot-and-dot/architecture/">Описание архитектуры</a>
+        </article>
+        <article class="diagram-card">
+          <a class="thumbnail" href="/assets/diagrams/data-model.svg" aria-label="Открыть физическую модель данных">
+            <img src="/assets/diagrams/data-model.svg" alt="Связи таблиц пользователей, меню, заказов и лояльности" loading="lazy">
+          </a>
+          <p class="eyebrow">ER-диаграмма</p>
+          <h3>Модель данных MVP</h3>
+          <p>Заказы, позиции и попытки оплаты разделены по владельцам данных.</p>
+          <a href="https://mariashapoval.github.io/robot-and-dot/models/">Описание модели</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="site-section" id="template" aria-labelledby="template-title">
+      <div class="section-head"><h2 id="template-title">Шаблон технического задания</h2></div>
+      <article class="feature template-feature">
+        <div>
+          <p class="eyebrow">Мой вклад в работу команды</p>
+          <h3>От цели до критериев приёмки</h3>
+          <p>Разработала и предложила проектным аналитикам шаблон ТЗ с примерами заполнения и чек-листом проверки требований. На витрине можно открыть самостоятельный пример на вымышленном проекте.</p>
+          <a class="button" href="/templates/technical-spec/">Открыть шаблон</a>
+        </div>
+        <dl class="example">
+          <div><dt>Границы</dt><dd>Поиск свободного слота, создание и отмена брони.</dd></div>
+          <div><dt>Бизнес-правило</dt><dd>Подтверждённые брони одного помещения не пересекаются.</dd></div>
+          <div><dt>Критерий приёмки</dt><dd>При конкурентных запросах конфликтующая бронь не сохраняется.</dd></div>
+        </dl>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-row">
+      <span>Мария Шаповал · Портфолио системного аналитика</span>
+      <a href="https://github.com/mariashapoval">GitHub</a>
+    </div>
+  </footer>
+</body>
+</html>

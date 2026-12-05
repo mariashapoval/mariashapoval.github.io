@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Демонстрационный концепт поиска по вымышленному медиархиву и перехода к тайм-коду.">
+  <link rel="canonical" href="https://mariashapoval.github.io/cases/media-archive/">
+  <title>Поиск по медиархиву | Мария Шаповал</title>
+  <link rel="stylesheet" href="/assets/styles.css">
+  <script src="/assets/theme.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">К содержанию</a>
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="brand" href="/">Мария Шаповал</a>
+      <nav aria-label="Основная навигация">
+        <a href="/#works" aria-current="location">Кейсы</a>
+        <a href="/#diagrams">Диаграммы</a>
+        <a href="/templates/technical-spec/">Шаблон ТЗ</a>
+      </nav>
+      <button class="theme-toggle" type="button" data-theme-toggle hidden>Тёмная тема</button>
+    </div>
+  </header>
+
+  <main id="main" class="narrow detail">
+
+    <p class="eyebrow">Демонстрационный кейс · Вымышленные данные</p>
+    <h1>Поиск по медиархиву</h1>
+    <p class="lead">Как найти короткий фрагмент внутри длинной записи и перейти к нужному моменту.</p>
+    <section aria-labelledby="goal">
+      <h2 id="goal">Задача</h2>
+      <p>Редактор ищет фразы и сюжеты в длинных учебных записях. Ручной просмотр можно сократить с помощью расшифровки, индекса и ссылки с тайм-кодом.</p>
+    </section>
+    <section aria-labelledby="flow">
+      <h2 id="flow">Сценарий работы</h2>
+      <ol>
+        <li>Редактор добавляет запись с названием и датой.</li>
+        <li>Система распознаёт речь и сохраняет фрагменты текста с временными отметками.</li>
+        <li>Редактор ищет по фразе, фильтрует результат и открывает запись с найденной точки.</li>
+        <li>Редактор проверяет фрагмент перед дальнейшим использованием.</li>
+      </ol>
+    </section>
+    <section aria-labelledby="example">
+      <h2 id="example">Пример результата поиска</h2>
+      <dl class="example">
+        <div><dt>Запрос</dt><dd>«Чтение в городском парке»</dd></div>
+        <div><dt>Запись</dt><dd>«Учебный выпуск. Городские события»</dd></div>
+        <div><dt>Фрагмент</dt><dd>02:14–02:28. «В субботу встречаемся в парке на открытом чтении».</dd></div>
+      </dl>
+    </section>
+    <section aria-labelledby="checks">
+      <h2 id="checks">Критерии приёмки</h2>
+      <ul>
+        <li>Результат поиска показывает название записи, фрагмент текста и тайм-код.</li>
+        <li>По нажатию на результат воспроизведение начинается с указанного времени.</li>
+        <li>При ошибке расшифровки запись получает статус ошибки. Редактор может повторить обработку без создания дубликата записи.</li>
+      </ul>
+    </section>
+    <a class="button secondary" href="/#works">К списку кейсов</a>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-row">
+      <span>Мария Шаповал · Портфолио системного аналитика</span>
+      <a href="https://github.com/mariashapoval">GitHub</a>
+    </div>
+  </footer>
+</body>
+</html>

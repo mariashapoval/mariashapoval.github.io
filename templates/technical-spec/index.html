@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Структура технического задания, заполненный пример на вымышленном проекте и чек-лист.">
+  <link rel="canonical" href="https://mariashapoval.github.io/templates/technical-spec/">
+  <title>Шаблон технического задания | Мария Шаповал</title>
+  <link rel="stylesheet" href="/assets/styles.css">
+  <script src="/assets/theme.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">К содержанию</a>
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="brand" href="/">Мария Шаповал</a>
+      <nav aria-label="Основная навигация">
+        <a href="/#works">Кейсы</a>
+        <a href="/#diagrams">Диаграммы</a>
+        <a href="/templates/technical-spec/" aria-current="page">Шаблон ТЗ</a>
+      </nav>
+      <button class="theme-toggle" type="button" data-theme-toggle hidden>Тёмная тема</button>
+    </div>
+  </header>
+
+  <main id="main" class="narrow detail">
+
+    <p class="eyebrow">Работа с требованиями</p>
+    <h1>Шаблон технического задания</h1>
+    <p class="lead">Разработала и предложила проектным аналитикам шаблон с примерами заполнения и чек-листом. Здесь представлен самостоятельно написанный пример с вымышленными данными.</p>
+    <div class="actions">
+      <a class="button" href="/templates/technical-spec/technical-spec.md" download>Скачать шаблон в Markdown</a>
+      <a class="button secondary" href="#example">Смотреть пример</a>
+    </div>
+    <section aria-labelledby="structure">
+      <h2 id="structure">Что включить в ТЗ</h2>
+      <ol>
+        <li><strong>Цель и границы.</strong> Что нужно изменить и какие сценарии входят в релиз.</li>
+        <li><strong>Роли и сценарии.</strong> Кто выполняет действие, при каких условиях и что происходит при ошибке.</li>
+        <li><strong>Требования и данные.</strong> Что должна делать система и какие правила она соблюдает.</li>
+        <li><strong>Критерии приёмки.</strong> Как проверить каждое существенное требование.</li>
+        <li><strong>Открытые вопросы.</strong> Какие решения ещё нужны и кто их принимает.</li>
+      </ol>
+    </section>
+    <section id="example" aria-labelledby="example-title">
+      <h2 id="example-title">Заполненный фрагмент</h2>
+      <div class="example">
+        <h3>Бронирование переговорных</h3>
+        <dl>
+          <div><dt>Цель</dt><dd>Сотрудники сами бронируют свободные переговорные.</dd></div>
+          <div><dt>Требование FR-01</dt><dd>После подтверждения система сохраняет бронь, если время помещения свободно. При конфликте показывает сообщение о занятости и сохраняет выбранную дату для повторного поиска.</dd></div>
+          <div><dt>Критерий AC-01</dt><dd>Два сотрудника одновременно подтверждают один слот. Система сохраняет одну бронь, а второму сотруднику показывает сообщение о занятости.</dd></div>
+        </dl>
+      </div>
+    </section>
+    <section aria-labelledby="checklist">
+      <h2 id="checklist">Чек-лист перед согласованием</h2>
+      <ul>
+        <li>Цели, границы и роли описаны однозначно.</li>
+        <li>У требований есть проверяемые критерии, включая ошибки и пограничные случаи.</li>
+        <li>Термины и статусы совпадают в требованиях, схемах и API.</li>
+        <li>Открытые вопросы видны команде и имеют владельцев.</li>
+      </ul>
+    </section>
+    <a class="button secondary" href="/">На главную</a>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-row">
+      <span>Мария Шаповал · Портфолио системного аналитика</span>
+      <a href="https://github.com/mariashapoval">GitHub</a>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Демонстрационный концепт ассистента для оператора поддержки с критериями приёмки.">
+  <link rel="canonical" href="https://mariashapoval.github.io/cases/assistant/">
+  <title>ИИ-ассистент для разбора обращений | Мария Шаповал</title>
+  <link rel="stylesheet" href="/assets/styles.css">
+  <script src="/assets/theme.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">К содержанию</a>
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="brand" href="/">Мария Шаповал</a>
+      <nav aria-label="Основная навигация">
+        <a href="/#works" aria-current="location">Кейсы</a>
+        <a href="/#diagrams">Диаграммы</a>
+        <a href="/templates/technical-spec/">Шаблон ТЗ</a>
+      </nav>
+      <button class="theme-toggle" type="button" data-theme-toggle hidden>Тёмная тема</button>
+    </div>
+  </header>
+
+  <main id="main" class="narrow detail">
+
+    <p class="eyebrow">Демонстрационный кейс · Вымышленные данные</p>
+    <h1>ИИ-ассистент для разбора обращений</h1>
+    <p class="lead">Как помочь оператору быстрее понять суть заявки и сохранить за ним решение о следующем действии.</p>
+    <section aria-labelledby="goal">
+      <h2 id="goal">Задача</h2>
+      <p>Оператору приходится читать переписку и вручную собирать детали перед ответом. Ассистент готовит краткую сводку, предлагает категорию и отмечает, какие сведения ещё нужны.</p>
+    </section>
+    <section aria-labelledby="scope">
+      <h2 id="scope">Границы MVP</h2>
+      <ul>
+        <li>Входные данные — текст обращения и разрешённые для оператора статьи учебной базы знаний.</li>
+        <li>Результат — черновик сводки, категория, ссылки на фрагменты источников и вопросы для уточнения.</li>
+        <li>Оператор принимает или редактирует черновик и сам отправляет ответ.</li>
+      </ul>
+    </section>
+    <section aria-labelledby="example">
+      <h2 id="example">Пример сценария</h2>
+      <dl class="example">
+        <div><dt>Обращение</dt><dd>«В тестовой системе мой отчёт завис на статусе “Готовится”».</dd></div>
+        <div><dt>Черновик</dt><dd>Категория «Отчёты». Известный факт — пользователь видит статус «Готовится». Нужно уточнить время запуска отчёта.</dd></div>
+        <div><dt>Решение оператора</dt><dd>Открыть справочную статью и запросить время запуска. Сохранить сводку после проверки.</dd></div>
+      </dl>
+    </section>
+    <section aria-labelledby="checks">
+      <h2 id="checks">Критерии приёмки</h2>
+      <ul>
+        <li>Поля сводки формируются из текста обращения и доступных источников. Для отсутствующих сведений выводятся вопросы.</li>
+        <li>Если справочная статья недоступна оператору, её текст и ссылка отсутствуют в черновике.</li>
+        <li>Если ассистент недоступен, обращение остаётся открытым и оператор может обработать его вручную.</li>
+      </ul>
+    </section>
+    <a class="button secondary" href="/#works">К списку кейсов</a>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-row">
+      <span>Мария Шаповал · Портфолио системного аналитика</span>
+      <a href="https://github.com/mariashapoval">GitHub</a>
+    </div>
+  </footer>
+</body>
+</html>

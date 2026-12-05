@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Приготовление домашнего хлеба в нотации BPMN. Дорожки участников, таймеры и альтернативные ветки процесса.">
+  <link rel="canonical" href="https://mariashapoval.github.io/diagrams/bread-baking/">
+  <title>Приготовление хлеба в нотации BPMN | Мария Шаповал</title>
+  <link rel="stylesheet" href="/assets/styles.css">
+  <link rel="stylesheet" href="/assets/diagram-viewer.css">
+  <script src="/assets/theme.js"></script>
+  <script src="/assets/diagram-viewer.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">К содержанию</a>
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="brand" href="/">Мария Шаповал</a>
+      <nav aria-label="Основная навигация">
+        <a href="/#works">Кейсы</a>
+        <a href="/#diagrams" aria-current="location">Диаграммы</a>
+        <a href="/templates/technical-spec/">Шаблон ТЗ</a>
+      </nav>
+      <button class="theme-toggle" type="button" data-theme-toggle hidden>Тёмная тема</button>
+    </div>
+  </header>
+
+  <main id="main" class="wrap diagram-page">
+    <a class="diagram-back" href="/#diagrams">← Все диаграммы</a>
+    <div class="diagram-heading">
+      <p class="eyebrow">BPMN-диаграмма</p>
+      <h1>Приготовление хлеба</h1>
+      <p>Схема показывает поиск рецепта, покупку продуктов, выпечку и дегустацию. На отдельных ветках показано, что происходит, если тесто не поднялось, хлеб подгорел или семья решила купить готовый.</p>
+    </div>
+
+    <figure class="diagram-board" aria-label="Схема приготовления хлеба" data-diagram-viewer data-diagram-start-y="0.34">
+      <div class="diagram-toolbar">
+        <div class="diagram-zoom" role="group" aria-label="Масштаб диаграммы" data-diagram-controls hidden>
+          <button type="button" data-zoom="fit" aria-pressed="true">Вписать</button>
+          <button type="button" data-zoom="actual" aria-pressed="false">100%</button>
+          <button type="button" data-zoom="out" aria-label="Уменьшить масштаб">−</button>
+          <output aria-label="Текущий масштаб"></output>
+          <button type="button" data-zoom="in" aria-label="Увеличить масштаб">+</button>
+        </div>
+        <a class="diagram-open" href="/assets/diagrams/bread-baking.png">Открыть изображение</a>
+      </div>
+      <div class="diagram-frame" tabindex="0" role="region" aria-label="Диаграмма с прокруткой" data-diagram-frame>
+        <img src="/assets/diagrams/bread-baking.png" alt="BPMN-диаграмма выпечки хлеба дома с дорожками участников, событиями ожидания и альтернативными исходами" width="12000" height="1670">
+      </div>
+    </figure>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-row">
+      <span>Мария Шаповал · Портфолио системного аналитика</span>
+      <a href="https://github.com/mariashapoval">GitHub</a>
+    </div>
+  </footer>
+</body>
+</html>

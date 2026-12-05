@@ -10,6 +10,7 @@ if (diagram) {
   const zoomOut = controls.querySelector('[data-zoom="out"]');
   const zoomIn = controls.querySelector('[data-zoom="in"]');
   const diagramWidth = Number(image.getAttribute('width'));
+  const startY = Number(diagram.dataset.diagramStartY ?? .48);
   const maxZoom = 2;
   const zoomStep = Math.SQRT2;
   let zoom = null;
@@ -29,16 +30,17 @@ if (diagram) {
   }
 
   function changeZoom(nextZoom) {
-    const wasFitted = zoom === null;
+    const atLeftEdge = frame.scrollLeft === 0;
     const centerX = (frame.scrollLeft + frame.clientWidth / 2) / image.clientWidth;
-    const centerY = (frame.scrollTop + frame.clientHeight / 2) / image.clientHeight;
+    const centerY = image.clientHeight <= frame.clientHeight
+      ? startY
+      : (frame.scrollTop + frame.clientHeight / 2) / image.clientHeight;
     zoom = nextZoom <= fitZoom() ? null : Math.min(maxZoom, nextZoom);
     renderZoom();
     if (zoom === null) return;
 
-    // At the first zoom, start at the first step in the main process lane.
-    frame.scrollLeft = wasFitted ? 0 : centerX * image.clientWidth - frame.clientWidth / 2;
-    frame.scrollTop = (wasFitted ? .48 : centerY) * image.clientHeight - frame.clientHeight / 2;
+    frame.scrollLeft = atLeftEdge ? 0 : centerX * image.clientWidth - frame.clientWidth / 2;
+    frame.scrollTop = centerY * image.clientHeight - frame.clientHeight / 2;
   }
 
   fitButton.addEventListener('click', () => changeZoom(0));

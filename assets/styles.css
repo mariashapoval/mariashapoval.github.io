@@ -186,7 +186,7 @@ a:hover { text-decoration-thickness: .14em; }
 
 .case-grid, .diagram-grid { display: grid; gap: .95rem; }
 .case-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); margin-top: .95rem; }
-.diagram-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.diagram-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 .case-card, .diagram-card {
   display: flex;
   flex-direction: column;
@@ -215,6 +215,7 @@ a:hover { text-decoration-thickness: .14em; }
 .diagram-feature { margin-bottom: .95rem; }
 .thumbnail--detail { align-self: center; margin-bottom: 0; padding: 0; }
 .thumbnail--detail img { object-fit: cover; object-position: 13% 48%; }
+.diagram-card .thumbnail--detail { align-self: stretch; }
 
 .template-feature { background: var(--tint); }
 .example {
@@ -242,9 +243,12 @@ a:hover { text-decoration-thickness: .14em; }
 .site-footer { color: var(--muted); font-size: .92rem; border-top: 1px solid var(--edge); padding-block: 1.15rem; }
 .footer-row { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .45rem 1rem; }
 
+@media (max-width: 1050px) {
+  .diagram-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
 @media (max-width: 780px) {
   .hero { grid-template-columns: 1fr; }
-  .diagram-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 
 @media (max-width: 590px) {

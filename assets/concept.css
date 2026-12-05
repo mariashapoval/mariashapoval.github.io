@@ -61,6 +61,8 @@
 .concept-text ul, .concept-text ol { margin-block: .55rem; padding-inline-start: 1.5rem; }
 .concept-text li + li { margin-top: .25rem; }
 .concept-text .button { margin-top: 1.6rem; }
+.concept-text--justified > :is(p, ul, ol) { max-width: none; }
+.concept-text--justified :is(p, li) { text-align: justify; hyphens: auto; }
 
 .concept-table {
   max-width: 100%;

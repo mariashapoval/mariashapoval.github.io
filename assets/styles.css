@@ -171,18 +171,10 @@ a:hover { text-decoration-thickness: .14em; }
   border-radius: .85rem;
   background: var(--surface);
 }
+.feature--text { grid-template-columns: minmax(0, 1fr); }
 .feature .eyebrow { margin-bottom: .45rem; }
 .feature h3 { font-family: var(--serif); font-size: clamp(1.8rem, 3.2vw, 2.4rem); letter-spacing: -.025em; }
 .feature h3 + p { margin-block: .6rem 1rem; color: var(--muted); }
-.feature-art { display: block; }
-.feature-art img {
-  width: 100%;
-  height: auto;
-  background: #fff;
-  padding: .6rem;
-  border: 1px solid var(--edge);
-  border-radius: .55rem;
-}
 
 .case-grid { display: grid; gap: .95rem; grid-template-columns: repeat(2, minmax(0, 1fr)); margin-top: .95rem; }
 .case-card {

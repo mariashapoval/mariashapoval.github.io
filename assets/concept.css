@@ -94,7 +94,6 @@
 .concept-figure img { height: auto; }
 .concept-figure figcaption { margin-top: .4rem; color: var(--muted); font-size: .9rem; }
 
-.template-hero > p:last-of-type { color: var(--hero-muted); }
 .template-hero .button { margin-top: 1rem; background: var(--highlight); color: var(--highlight-ink); }
 .template-text .concept-table :is(th, td) { overflow-wrap: break-word; }
 .template-text .concept-table[data-requirement-ids] :is(th, td):first-child { white-space: nowrap; }

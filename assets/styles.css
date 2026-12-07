@@ -184,10 +184,8 @@ a:hover { text-decoration-thickness: .14em; }
   border-radius: .55rem;
 }
 
-.case-grid, .diagram-grid { display: grid; gap: .95rem; }
-.case-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); margin-top: .95rem; }
-.diagram-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
-.case-card, .diagram-card {
+.case-grid { display: grid; gap: .95rem; grid-template-columns: repeat(2, minmax(0, 1fr)); margin-top: .95rem; }
+.case-card {
   display: flex;
   flex-direction: column;
   align-items: flex-start;
@@ -197,8 +195,8 @@ a:hover { text-decoration-thickness: .14em; }
   border-radius: .75rem;
   background: var(--surface);
 }
-.case-card p:not(.eyebrow), .diagram-card p { color: var(--muted); }
-.case-card a, .diagram-card a:last-child { margin-top: auto; font-weight: 650; }
+.case-card p:not(.eyebrow) { color: var(--muted); }
+.case-card a { margin-top: auto; font-weight: 650; }
 .thumbnail {
   display: grid;
   grid-template-rows: minmax(0, 1fr);
@@ -216,7 +214,6 @@ a:hover { text-decoration-thickness: .14em; }
 .diagram-feature { margin-bottom: .95rem; }
 .thumbnail--detail { align-self: center; margin-bottom: 0; padding: 0; }
 .thumbnail--detail img { object-fit: cover; object-position: 13% 48%; }
-.diagram-card .thumbnail--detail { align-self: stretch; }
 
 .template-feature { background: var(--tint); }
 .example {
@@ -244,10 +241,6 @@ a:hover { text-decoration-thickness: .14em; }
 .site-footer { color: var(--muted); font-size: .92rem; border-top: 1px solid var(--edge); padding-block: 1.15rem; }
 .footer-row { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .45rem 1rem; }
 
-@media (max-width: 1050px) {
-  .diagram-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-}
-
 @media (max-width: 780px) {
   .hero { grid-template-columns: 1fr; }
 }
@@ -256,5 +249,5 @@ a:hover { text-decoration-thickness: .14em; }
   .header-row { gap: .5rem .85rem; padding-block: .75rem; }
   .header-row nav { order: 2; width: 100%; margin-inline-start: 0; }
   .theme-toggle { margin-inline-start: auto; }
-  .feature, .case-grid, .diagram-grid { grid-template-columns: 1fr; }
+  .feature, .case-grid { grid-template-columns: 1fr; }
 }
